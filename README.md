@@ -1,4 +1,4 @@
-\# LeetCode Solutions
+# LeetCode Solutions
 
 
 
@@ -6,23 +6,23 @@ Here I keep the solutions to the LeetCode problems I’ve solved. I always try t
 
 
 
-\## Structure
+## Structure
 
 Each problem is placed in a class with its corresponding name; the Core class acts as the main entry point, instantiating each problem class to test the solution algorithm developed within it.
 
 
 
-\## Languages
+## Languages
 
-Java
+- Java
 
 
 
-\## Progress
+## Progress
 
-\- Easy: 3
+- Easy: 3
 
-\- Medium: 1
+- Medium: 1
 
-\- Hard: 0
+- Hard: 0
 
